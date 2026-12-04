@@ -1,0 +1,22 @@
+{
+  "itemGroup.cozytavernmaster.main": "Cozy Tavern Master",
+  "item.cozytavernmaster.tavern_coin": "Tavern Coin",
+  "item.cozytavernmaster.booster_pack": "Tavern TCG Booster Pack",
+  "item.cozytavernmaster.tcg_card": "Tavern Playing Card",
+  "item.cozytavernmaster.card_binder": "Tavern Card Binder",
+  "item.cozytavernmaster.wooden_tankard": "Oak Tavern Tankard",
+  "item.cozytavernmaster.ale_bottle": "Aged Tavern Ale Bottle",
+  "rarity.cozytavernmaster.common": "Common",
+  "rarity.cozytavernmaster.uncommon": "Uncommon",
+  "rarity.cozytavernmaster.rare": "Rare",
+  "rarity.cozytavernmaster.epic": "Epic",
+  "rarity.cozytavernmaster.tavern_legend": "Tavern Legend",
+  "finish.cozytavernmaster.normal": "Normal",
+  "finish.cozytavernmaster.foil": "Foil",
+  "finish.cozytavernmaster.aged": "Aged",
+  "archetype.cozytavernmaster.ale": "Ale",
+  "archetype.cozytavernmaster.hearth": "Hearth",
+  "archetype.cozytavernmaster.shadow": "Shadow",
+  "archetype.cozytavernmaster.wild": "Wild",
+  "archetype.cozytavernmaster.relic": "Relic"
+}
